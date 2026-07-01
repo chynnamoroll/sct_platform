@@ -2,7 +2,8 @@
   {
     "userId": "usr_001",
     "username": "admin_sct",
-    "password_hash": "$2b$10$EixZaYVK1e...", 
+    "password": "admin1234",
+    "password_hash": "$2a$12$xN.utsGfXbCKKW2WaJ4QT.eD0gheX9TDgZ6w1ntjYqDhqmuu7FSnK",
     "role": "admin",
     "isActive": true,
     "createdAt": "2026-01-15T08:30:00Z",
@@ -11,7 +12,8 @@
   {
     "userId": "usr_002",
     "username": "tech_qhouse",
-    "password_hash": "$2b$10$EixZaYVK1e...", 
+    "password": "tech1234",
+    "password_hash": "$2a$12$8/Qf5BBVCBMgmzDd/I8NneDS/75nSqvmlyrQonKfRiLgkLHRL/zOe",
     "role": "user",
     "isActive": true,
     "createdAt": "2026-02-20T09:00:00Z",

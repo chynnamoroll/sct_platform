@@ -1,0 +1,12 @@
+[
+  {
+    "roleId": "role_admin",
+    "roleName": "Administrator",
+    "permissions": ["view_dashboard", "create_pm", "approve_pm", "manage_users"]
+  },
+  {
+    "roleId": "role_technician",
+    "roleName": "Technician / Field Engineer",
+    "permissions": ["view_dashboard", "create_pm"]
+  }
+]

@@ -1,0 +1,7 @@
+[
+    {
+        "token": "eyJhbGciOiJIUzI1NiIsIn...",
+        "invalidatedAt": "2026-07-01T15:00:00Z",
+        "expiresAt": "2026-07-02T15:00:00Z"
+    }
+]

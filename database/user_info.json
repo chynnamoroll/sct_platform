@@ -5,7 +5,8 @@
     "lastName": "สายตรวจ",
     "email": "somchai.a@siamchem.com",
     "tel": "081-234-5678",
-    "department": "Service Management",
+    "deptId": "dept_service_mgt",
+    "roleId": "role_admin",
     "position": "Service Manager",
     "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=somchai"
   },
@@ -15,7 +16,8 @@
     "lastName": "เก่งงาน",
     "email": "wichai.k@siamchem.com",
     "tel": "089-876-5432",
-    "department": "Field Engineering",
+    "deptId": "dept_field_eng",
+    "roleId": "role_technician",
     "position": "Senior Maintenance Technician",
     "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=wichai"
   }

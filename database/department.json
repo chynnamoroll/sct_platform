@@ -1,0 +1,12 @@
+[
+  {
+    "deptId": "dept_service_mgt",
+    "deptName": "Service Management",
+    "description": "ฝ่ายบริหารจัดการงานบริการและตรวจสอบระบบ"
+  },
+  {
+    "deptId": "dept_field_eng",
+    "deptName": "Field Engineering",
+    "description": "ฝ่ายวิศวกรรมสนามและปฏิบัติการหน้างาน"
+  }
+]

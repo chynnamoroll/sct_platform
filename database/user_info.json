@@ -1,0 +1,22 @@
+[
+  {
+    "userId": "usr_001",
+    "firstName": "สมชาย",
+    "lastName": "สายตรวจ",
+    "email": "somchai.a@siamchem.com",
+    "tel": "081-234-5678",
+    "department": "Service Management",
+    "position": "Service Manager",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=somchai"
+  },
+  {
+    "userId": "usr_002",
+    "firstName": "วิชัย",
+    "lastName": "เก่งงาน",
+    "email": "wichai.k@siamchem.com",
+    "tel": "089-876-5432",
+    "department": "Field Engineering",
+    "position": "Senior Maintenance Technician",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=wichai"
+  }
+]

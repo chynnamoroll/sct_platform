@@ -1,0 +1,52 @@
+[nodemon] starting `node src/index.js`
+node:internal/modules/esm/resolve:275
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'D:\MyProject\dev_space\sct_platform\backend\src\routes\auth.routes' imported from D:\MyProject\dev_space\sct_platform\backend\src\index.js
+    at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+    at moduleResolve (node:internal/modules/esm/resolve:860:10)
+    at defaultResolve (node:internal/modules/esm/resolve:984:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///D:/MyProject/dev_space/sct_platform/backend/src/routes/auth.routes'
+}
+
+Node.js v22.15.1
+[nodemon] app crashed - waiting for file changes before starting...
+
+import express from 'express';
+import cors from 'cors';
+import cookieParser from 'cookie-parser';
+import dotenv from 'dotenv';
+import authRoutes from './routes/auth.routes';
+
+// 🌟 เรียกใช้งานตั้งค่าตัวแปรจากไฟล์ .env
+dotenv.config();
+
+const app = express();
+const PORT = process.env.PORT || 5000;
+
+// Config ตัวกรองข้อมูล (Middlewares)
+app.use(cors({
+    origin: 'http://localhost:3000', // หน้าบ้าน Next.js ของเรา
+    credentials: true
+}));
+app.use(express.json());
+app.use(cookieParser());
+
+app.get('/health', (req, res) => {
+    return res.status(200).json({ status: 'OK', message: 'SIAM-CHEMIETECH API Is Ready' });
+});
+
+app.use('/api/auth', authRoutes);
+
+app.listen(PORT, () => {
+    console.log(`🚀 Server Express กำลังรันอย่างปลอดภัยที่พอร์ต ${PORT}`);
+});
+
+โค้ดนี้เป็นส่วนของหลังบ้าน ผมเจอปัญหาที่คอนใช้ ts ไม่เป็นปัญหาคือการ import routes
